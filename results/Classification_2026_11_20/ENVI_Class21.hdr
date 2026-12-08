@@ -1,6 +1,6 @@
 ENVI
 description = {
-  This files contains: the wavelengths, mean, mean + sigma, mean - sigma, and the spectra of: PIG_0396_C_601_Aqueduc; PIG_0398_A_601_Gaudre; PIG_0399_E_601_Mas_Flechons; PIG_0269_D_601_Soyons; }
+  This files contains: the wavelengths, mean, mean + sigma, mean - sigma, and the spectra of: PIG_0396_C_601_Aqueduc; PIG_0398_A_601_Gaudre; PIG_0399_E_601_Mas_Flechons; PIG_0269_D_601_Voulte; }
 samples = 1
 lines = 9
 bands = 780

@@ -42,7 +42,7 @@ Class15    PIG_0400_D_601_Le_Destet
 Class15    PIG_0400_E_601_Le_Destet
 Class15    PIG_0400_F_601_Le_Destet
 Class16    PIG_0209_E_601_Puech
-Class16    PIG_0269_A_601_Soyons
+Class16    PIG_0269_A_601_Voulte
 Class17    OKHRA-CPR-n7
 Class18    PIG_0401_I_601_Otello
 Class18    PIG_0401_J_601_Otello
@@ -65,7 +65,7 @@ Class20    PIG_0399_D_601_Mas_Flechons
 Class21    PIG_0396_C_601_Aqueduc
 Class21    PIG_0398_A_601_Gaudre
 Class21    PIG_0399_E_601_Mas_Flechons
-Class21    PIG_0269_D_601_Soyons
+Class21    PIG_0269_D_601_Voulte
 Class22    PIG_0189_X_602_Fontanisse
 Class22    PIG_0013_X_602_Cornillon
 Class22    PIG_0262_X_602_Saint_Nazaire_R

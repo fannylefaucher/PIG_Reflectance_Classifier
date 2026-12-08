@@ -1,4 +1,4 @@
-# This files contains: the wavelengths, mean, mean + sigma, mean - sigma, and the spectra of: PIG_0396_C_601_Aqueduc; PIG_0398_A_601_Gaudre; PIG_0399_E_601_Mas_Flechons; PIG_0269_D_601_Soyons; 
+# This files contains: the wavelengths, mean, mean + sigma, mean - sigma, and the spectra of: PIG_0396_C_601_Aqueduc; PIG_0398_A_601_Gaudre; PIG_0399_E_601_Mas_Flechons; PIG_0269_D_601_Voulte; 
 402.0    0.052692750000000003    0.06319099355249487    0.04219450644750514    0.0    0.063083    0.055132    0.057338    0.035218
 406.0    0.052692750000000003    0.06319099355249487    0.04219450644750514    0.0    0.063083    0.055132    0.057338    0.035218
 410.0    0.052692750000000003    0.06319099355249487    0.04219450644750514    0.0    0.063083    0.055132    0.057338    0.035218

@@ -1,4 +1,4 @@
-# This files contains: the wavelengths, mean, mean + sigma, mean - sigma, and the spectra of: PIG_0209_E_601_Puech; PIG_0269_A_601_Soyons; 
+# This files contains: the wavelengths, mean, mean + sigma, mean - sigma, and the spectra of: PIG_0209_E_601_Puech; PIG_0269_A_601_Voulte; 
 450.0    0.049698    0.053173    0.046223    0.0    0.053173    0.046223
 454.0    0.0636595    0.067711    0.059607999999999994    0.0    0.067711    0.059608
 458.0    0.0499725    0.059721    0.040224    0.0    0.059721    0.040224
