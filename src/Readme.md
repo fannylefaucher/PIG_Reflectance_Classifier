@@ -1,6 +1,6 @@
 This folder contains the source code to run the application in Python.
 
-To launch the application, run Classification_app.py.
+To launch the application, run Classification_app.py. It opens a graphical user interface.
 
 The packages and their version needed to launch it are described in requirements.txt and environment.yml.
 
