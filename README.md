@@ -13,6 +13,12 @@ These set of thresholds can be loaded again using the _Load criteria_ button.
 - Save the classification results (spectra per class, figures showing each class, envi files of each class and more...) using the _Save classes_ button.
 - Load a new sample, compare it to the classification you made and/or save it into the database using the _Add sample_ panel.
 - The app can be used on different spectral databases by modifying the R_nowater.xlsx and R.xlsx files in the data folder.
+## Content
+- The _data_ folder contains the spectral database of coloring materials.
+- The _src_ folder contains the python code.
+- The _criteria_values_ folder contains the criteria value thresholds defined for each classto perform the initial classification.
+- The _results_ folder contain figures and files describing the initial classification.
+- The _release_ folder contains the application as an .exe (which should run independently without having to install python). It relies on the data folder contained in this folder.
 ## Contributors
 Fanny Lefaucher, Bernard Schmitt, Emilie Chalmin, Helene Salomon, and many other collaborators who helped in performing the measurements.
 
